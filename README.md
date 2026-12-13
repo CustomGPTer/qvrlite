@@ -12,6 +12,12 @@
 
 QVRLite is a smaller, simpler QVR for Android. One tap starts recording, another saves it. No internet access, no location, no adverts. It installs alongside QVR. In beta.
 
+## A simple Kimcy929 Quick Video Recorder alternative
+
+Looking for **Quick Video Recorder by Kimcy929**? QVRLite is a free, simple **quick video recorder** and **background video recorder** for Android in the same spirit: one-tap recording icons, recording with the screen off (a screen-off, hidden video recorder that starts without opening the app) and dashcam mode. Kimcy929's app was last updated in 2021 and its Exodus Privacy report lists an advert kit and two trackers. QVRLite has none, has no internet access, and keeps recordings private by default. For more settings, see [QVR](https://torusapps.com/qvr/).
+
+QVRLite is an independent app. It is not made by, or connected with, Kimcy929.
+
 > **Please read before you download:** Some uses of QVRLite can break the law. [What the law says](https://torusapps.com/law/#qvrlite).
 
 ## Download the QVRLite APK
