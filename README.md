@@ -10,7 +10,25 @@
 
 ## About QVRLite
 
-QVRLite is a smaller, simpler QVR for Android. One tap starts recording, another saves it. No internet access, no location, no adverts. It installs alongside QVR. In beta.
+QVRLite is a smaller, simpler version of QVR. It installs as a separate app, with its own settings and recordings.
+
+### Recording
+
+- **One-tap icons and widgets:** Start and stop from the home screen.
+- **Camera and lens:** Back, front or a chosen lens.
+- **Pause and resume:** From the main screen or the notification.
+- **Quality and sound:** Resolution, frame rate and audio settings.
+
+### Long recordings
+
+- **Limits and repeat:** A 300 MB file limit and repeat recording are on from the start.
+- **Dashcam mode:** Keeps the newest clips and removes the oldest.
+
+### Your recordings
+
+- **Private by default:** New recordings stay inside QVRLite, out of the gallery.
+- **Recordings list:** Previews and lengths, with export and bulk delete.
+- **PIN lock:** Protects settings and recordings.
 
 ## A simple Kimcy929 Quick Video Recorder alternative
 
