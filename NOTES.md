@@ -1,9 +1,10 @@
-QVRLite 1.0.2 beta 1
+QVRLite 1.0.3 beta 1
 
-New
-- QVRLite is now in Simplified Chinese as well as English. Phones set to Chinese show QVRLite in Chinese automatically.
-- Settings > Theme settings > Language: choose Automatic (phone language), English or 简体中文. On Android 13 and later you can also choose it in the phone's own Settings > Apps > QVRLite > Language.
+Fixed
+- Changing QVRLite's language in the phone's own Settings > Apps > QVRLite > Language now takes effect straight away, without restarting QVRLite.
+- Home-screen recording icons and the menu you get by holding the QVRLite icon now change language along with the app.
+- Chinese: Repeat recording is now called 分段录制, so it is no longer mixed up with dash cam looping (循环录制).
 
-QVRLite 现已支持简体中文。手机语言为中文时会自动显示中文，也可以在“设置 > 主题设置 > 语言”中选择。
+修复：在手机“设置 > 应用 > QVRLite > 语言”中更改语言后立即生效；主屏幕录制图标和长按 QVRLite 图标出现的菜单会随应用语言切换；“分段录制”不再与行车记录模式的循环录制混淆。
 
 Nothing else has changed. Install over your current QVRLite to keep your settings and recordings.
