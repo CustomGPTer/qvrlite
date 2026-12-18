@@ -1,17 +1,9 @@
-QVRLite 1.0.1 beta 1
-
-Fixes
-- Tapping a recording icon or widget when QVRLite can't record (camera or microphone access turned off) now shows "QVRLite could not start" instead of closing the app.
-- Recordings you delete in your Gallery app drop out of QVRLite's list by themselves, and Dashcam keeps going.
-- Only your own QVRLite icons can start or stop a recording. Other apps on the phone can't.
-- Photo mode lets focus and brightness settle for about a second, so photos are sharper and better lit.
-- The main screen shows the right version number.
+QVRLite 1.0.2 beta 1
 
 New
-- An animated opening screen, and a cleaner start-up screen on Android 12 and later.
-- Settings > About QVRLite: website, check for updates, more apps, privacy policy and email, all on torusapps.com.
+- QVRLite is now in Simplified Chinese as well as English. Phones set to Chinese show QVRLite in Chinese automatically.
+- Settings > Theme settings > Language: choose Automatic (phone language), English or 简体中文. On Android 13 and later you can also choose it in the phone's own Settings > Apps > QVRLite > Language.
 
-Removed
-- Recording reminders.
+QVRLite 现已支持简体中文。手机语言为中文时会自动显示中文，也可以在“设置 > 主题设置 > 语言”中选择。
 
-Install over your current QVRLite to keep your settings and recordings.
+Nothing else has changed. Install over your current QVRLite to keep your settings and recordings.
