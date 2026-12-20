@@ -1,7 +1,8 @@
-QVRLite 1.0.5 beta 1
+QVRLite 1.0.6-beta1
 
-Fixed
-- Wording fixes in the new languages: the delete question, the export and delete progress line, the "options explained" count in Settings help, and the "no camera available" message now read correctly in German, Spanish, French, Portuguese, Russian and Hindi.
-- "Preparing video / photo / audio" and the lens types in the camera list (ultra-wide, telephoto, main) were still shown in English in every language, Chinese included. They are now translated.
+New
+- QVRLite is now open source under the GNU GPL version 3. Anyone can read the code, check what it does and build it themselves: github.com/CustomGPTer/qvrlite
+- Settings > About has a new "Open source (GPL-3.0)" row that opens the source code and licence.
+- Each release is now checked automatically against the published source, file for file.
 
-Nothing else has changed. Install over your current QVRLite to keep your settings and recordings.
+Nothing else has changed. Install over your current QVRLite to keep everything.
