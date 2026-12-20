@@ -1,0 +1,12 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// QVRLite – Copyright (C) 2026 Jonathan Jackson – torusapps.com
+// Forks must keep the torusapps.com credit. See NOTICE.
+plugins { id 'com.android.application' }
+android {
+    namespace 'uk.co.qvr.lite'
+    compileSdk 37
+    buildToolsVersion '37.0.0'
+    defaultConfig { applicationId 'uk.co.qvr.lite'; minSdk 29; targetSdk 37; versionCode 7; versionName '1.0.6-beta1' }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+    buildTypes { release { minifyEnabled false } }
+}

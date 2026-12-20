@@ -1,0 +1,24 @@
+<resources>
+ <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+  <item name="android:fontFamily">sans</item><item name="android:colorAccent">#087F70</item>
+  <item name="android:windowLightStatusBar">true</item><item name="android:statusBarColor">#FFFFFF</item>
+  <item name="android:navigationBarColor">#FFFFFF</item><item name="android:windowLightNavigationBar">true</item>
+  <item name="android:windowActionModeOverlay">true</item><item name="android:windowBackground">#FFFFFF</item>
+ </style>
+ <style name="AppThemeDark" parent="android:style/Theme.Material.NoActionBar">
+  <item name="android:fontFamily">sans</item><item name="android:colorAccent">#39B7A0</item>
+  <item name="android:windowLightStatusBar">false</item><item name="android:statusBarColor">#17221F</item>
+  <item name="android:navigationBarColor">#17221F</item><item name="android:windowLightNavigationBar">false</item>
+  <item name="android:windowActionModeOverlay">true</item><item name="android:windowBackground">#17221F</item>
+ </style>
+ <style name="QuickActionTheme" parent="android:style/Theme.Translucent.NoTitleBar">
+  <item name="android:windowIsTranslucent">true</item>
+  <item name="android:windowBackground">@android:color/transparent</item>
+  <item name="android:backgroundDimEnabled">false</item>
+  <item name="android:windowDisablePreview">true</item>
+  <item name="android:windowContentOverlay">@null</item>
+  <item name="android:windowAnimationStyle">@null</item>
+  <item name="android:windowDrawsSystemBarBackgrounds">false</item>
+  <item name="android:windowNoTitle">true</item>
+ </style>
+</resources>

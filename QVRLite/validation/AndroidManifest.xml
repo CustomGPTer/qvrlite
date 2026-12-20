@@ -1,0 +1,1 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="uk.co.qvr.lite.validation"><uses-sdk android:minSdkVersion="29" android:targetSdkVersion="37"/><application android:label="QVRLite validation"/><instrumentation android:name="uk.co.qvr.lite.validation.SmokeInstrumentation" android:targetPackage="uk.co.qvr.lite" android:functionalTest="true"/></manifest>

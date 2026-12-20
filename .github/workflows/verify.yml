@@ -1,0 +1,38 @@
+# Builds QVRLite from this source and checks that the published APK
+# matches it file for file. Runs on each release, or from the Actions tab.
+name: Verify release
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to check, such as v1.0.0-beta1
+        required: true
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.release.tag_name || inputs.tag }}
+      - name: Install the build tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq openjdk-21-jdk-headless
+          echo "JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64" >> "$GITHUB_ENV"
+          echo "/usr/lib/jvm/java-21-openjdk-amd64/bin" >> "$GITHUB_PATH"
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "build-tools;37.0.0" "platforms;android-37.2" > /dev/null
+      - name: Build from source (unsigned)
+        working-directory: QVRLite
+        run: python3 scripts/build_sdk.py
+      - name: Download the published APK
+        run: gh release download "${{ github.event.release.tag_name || inputs.tag }}" --pattern '*.apk' --dir published
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Compare
+        run: |
+          sha256sum published/*.apk
+          python3 .github/verify_apk.py published/*.apk QVRLite/build-sdk/aligned.apk

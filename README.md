@@ -8,6 +8,29 @@
 
 <p align="center"><img src="screens/qvrlite-1.webp" width="220" alt="QVRLite screen 1"> <img src="screens/qvrlite-2.webp" width="220" alt="QVRLite screen 2"> <img src="screens/qvrlite-3.webp" width="220" alt="QVRLite screen 3"></p>
 
+## Open source
+
+QVRLite is free and open source under the [GNU GPL version 3](LICENSE), with the additional terms in [NOTICE](NOTICE). Anyone can read the code, check what it does and build it themselves.
+
+- **Source code:** the [`QVRLite/`](QVRLite/) folder.
+- **How it is secured:** [SECURITY.md](SECURITY.md) explains what it protects against and how.
+- **Every release is checked:** the [Verify release](../../actions/workflows/verify.yml) workflow builds QVRLite from this code and confirms the published APK matches it file for file (apart from its signature).
+- **Forks are welcome,** but they must keep the credit "Based on QVRLite by Jonathan Jackson – torusapps.com" in their About screen, use their own name and icon, and stay under GPL-3.0.
+- **Questions and ideas:** [Torus Apps community](https://github.com/CustomGPTer/torus-community/discussions).
+
+### Build it yourself
+
+Linux or WSL, Python 3, JDK 21, Android SDK Platform 37.2 and Build Tools 37.0.0:
+
+```
+cd QVRLite
+export ANDROID_HOME=/path/to/android-sdk
+python3 scripts/build_sdk.py
+python3 ../.github/verify_apk.py QVRLite.apk build-sdk/aligned.apk
+```
+
+The last line compares your build with an APK downloaded from torusapps.com or the Releases page.
+
 ## About QVRLite
 
 QVRLite is a smaller, simpler version of QVR. It installs as a separate app, with its own settings and recordings.
@@ -54,6 +77,6 @@ Full details: [privacy policy](https://torusapps.com/qvrlite/privacy/) and [term
 
 ---
 
-QVRLite is developed by Jonathan Jackson and is one of the free Android apps at [Torus Apps](https://torusapps.com/), all with no adverts and no tracking. Questions: [hello@torusapps.com](mailto:hello@torusapps.com).
+QVRLite is developed by Jonathan Jackson, is open source under GPL-3.0, and is one of the free Android apps at [Torus Apps](https://torusapps.com/), all with no adverts and no tracking. Questions: [hello@torusapps.com](mailto:hello@torusapps.com).
 
 If it's useful to you, you can [buy me a coffee](https://torusapps.com/coffee?from=github). Even one helps, and nothing is ever locked.
