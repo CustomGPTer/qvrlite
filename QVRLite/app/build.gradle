@@ -6,7 +6,7 @@ android {
     namespace 'uk.co.qvr.lite'
     compileSdk 37
     buildToolsVersion '37.0.0'
-    defaultConfig { applicationId 'uk.co.qvr.lite'; minSdk 29; targetSdk 37; versionCode 7; versionName '1.0.6-beta1' }
+    defaultConfig { applicationId 'uk.co.qvr.lite'; minSdk 29; targetSdk 37; versionCode 8; versionName '1.0.7-beta1' }
     compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
     buildTypes { release { minifyEnabled false } }
 }

@@ -15,7 +15,7 @@ def run(*args):subprocess.run([str(x) for x in args],check=True,cwd=root)
 ET.register_namespace('android','http://schemas.android.com/apk/res/android')
 manifest=ET.parse(root/'app/src/main/AndroidManifest.xml');manifest.getroot().set('package','uk.co.qvr.lite');manifest.write(out/'AndroidManifest.xml',encoding='utf-8',xml_declaration=True)
 run(bt/'aapt2','compile','--dir',root/'app/src/main/res','-o',out/'resources.zip')
-run(bt/'aapt2','link','-o',out/'resources.apk','--manifest',out/'AndroidManifest.xml','-I',platform,'--java',out/'generated','--min-sdk-version','29','--target-sdk-version','37','--version-code','7','--version-name','1.0.6-beta1',out/'resources.zip')
+run(bt/'aapt2','link','-o',out/'resources.apk','--manifest',out/'AndroidManifest.xml','-I',platform,'--java',out/'generated','--min-sdk-version','29','--target-sdk-version','37','--version-code','8','--version-name','1.0.7-beta1',out/'resources.zip')
 sources=list((root/'app/src/main/java').rglob('*.java'))+list((out/'generated').rglob('*.java'))
 classes=out/'classes';shutil.rmtree(classes,ignore_errors=True);classes.mkdir()
 if ecj:

@@ -1,4 +1,4 @@
-# QVRLite 1.0.6-beta1
+# QVRLite 1.0.7-beta1
 
 ## Languages (from this version)
 
@@ -18,7 +18,7 @@ every `%1$s` placeholder, then add the language tag and its own-language name to
 
 Created for Jon Jackson on 20 November 2026 from the supplied QVR 2.4.0 source.
 
-Package: `uk.co.qvr.lite` · versionCode: `7` · minimum Android: `10` (API 29) · target API: `37`.
+Package: `uk.co.qvr.lite` · versionCode: `8` · minimum Android: `10` (API 29) · target API: `37`.
 
 QVRLite installs alongside QVR. Its settings, private storage, recording provider and default shared folders are separate. There is no automatic import from QVR. Both apps use the supplied original qvr-modern signing identity; changing the package makes this a separate app.
 

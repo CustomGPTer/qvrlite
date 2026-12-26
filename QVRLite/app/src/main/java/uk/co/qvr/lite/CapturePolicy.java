@@ -11,6 +11,34 @@ public final class CapturePolicy {
     return Math.max(min, Math.min(max, n));
   }
 
+  /** Size limit used when none is set, so a recording always fits a 4 GB file. */
+  public static final long DEFAULT_CLIP_BYTES = 3_800_000_000L;
+
+  /** The clip size, in bytes, that the user asked for. */
+  public static long clipLimit(int megabytes) {
+    return megabytes <= 0 ? DEFAULT_CLIP_BYTES : megabytes * 1024L * 1024L;
+  }
+
+  /**
+   * File length at which the service ends a clip. The encoder still writes about two seconds of data
+   * after that, so the finished file lands close to the limit instead of past it.
+   */
+  public static long clipTarget(long limit, long bitsPerSecond, boolean early) {
+    long target = limit - bitsPerSecond / 4;
+    if (early) target = Math.min(target, limit * 95 / 100);
+    return Math.max(target, limit / 2);
+  }
+
+  /** The recorder's own limit. It only guards against a service that could not end the clip itself. */
+  public static long recorderLimit(long limit, long bitsPerSecond) {
+    return limit + Math.max(100_000_000L, bitsPerSecond * 2);
+  }
+
+  /** Recorded time left in a clip, not counting pauses. Long.MAX_VALUE when there is no time limit. */
+  public static long clipTimeLeft(int seconds, long sinceStart, long paused) {
+    return seconds <= 0 ? Long.MAX_VALUE : Math.max(0, seconds * 1000L - (sinceStart - paused));
+  }
+
   public static int orientation(int sensor, int displayDegrees, boolean front) {
     return (sensor + (front ? displayDegrees : -displayDegrees) + 360) % 360;
   }
