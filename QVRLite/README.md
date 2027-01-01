@@ -16,11 +16,11 @@ every `%1$s` placeholder, then add the language tag and its own-language name to
 `Str.LANGUAGES` / `Str.LANGUAGE_NAMES` and the tag to `locales_config.xml`.
 
 
-Created for Jon Jackson on 20 November 2026 from the supplied QVR 2.4.0 source.
+Developed by Jonathan Jackson. First released on 20 November 2026, based on QVR 2.4.0.
 
 Package: `uk.co.qvr.lite` · versionCode: `8` · minimum Android: `10` (API 29) · target API: `37`.
 
-QVRLite installs alongside QVR. Its settings, private storage, recording provider and default shared folders are separate. There is no automatic import from QVR. Both apps use the supplied original qvr-modern signing identity; changing the package makes this a separate app.
+QVRLite installs alongside QVR. Its settings, private storage, recording provider and default shared folders are separate. There is no automatic import from QVR. Both apps use the same qvr-modern signing key; changing the package makes this a separate app.
 
 ## Install and first use
 
@@ -30,11 +30,11 @@ QVRLite installs alongside QVR. Its settings, private storage, recording provide
 4. Tap a recording icon to start; tap it again to stop and save. The main screen also provides recording controls and a timer.
 5. Open Recordings for thumbnails, duration, playback, selection, bulk export and bulk deletion.
 
-New recordings start in private app storage, matching the screenshot. Export important recordings before uninstalling QVRLite or clearing its data. Shared recordings, if enabled, use DCIM/QVRLite or Music/QVRLite; dashcam uses a separate Dashcam subfolder.
+New recordings start in private app storage. Export important recordings before uninstalling QVRLite or clearing its data. Shared recordings, if enabled, use DCIM/QVRLite or Music/QVRLite; dashcam uses a separate Dashcam subfolder.
 
-## Confirmed removal choices
+## What QVRLite leaves out
 
-All 18 recommended answers were accepted. Flashlight is removed everywhere: main screen, recording engine, notification actions, widgets, shortcuts, startup callbacks and help. No torch-enabling path remains; cameras explicitly keep their flash off where supported.
+Flashlight is removed everywhere: main screen, recording engine, notification actions, widgets, shortcuts, startup callbacks and help. No torch-enabling path remains; cameras explicitly keep their flash off where supported.
 
 Removed: start/stop vibration and its permission; app-generated start/stop sounds; live camera preview; editable notification title; geotagging and location permissions; manual video bitrate; manual white balance; manual exposure compensation; the wide-lens workaround switch; the repeat-fix switch; the four preset shortcut rows in Settings; and the flashlight widget row.
 
@@ -57,14 +57,14 @@ Camera2 capture requests and the camera device close before the encoder is stopp
 - Camera2, automatic default rear camera, 1× zoom, automatic orientation, system theme.
 - Other optional switches off, including stabilisation, DND, pause/resume notification buttons and night vision.
 
-The supplied screenshot is only 96 pixels wide. The clearly visible switch states were used; existing source defaults were used where the image was unclear, as authorised in answer 18A. Android controls permission and notification availability.
+Android controls permission and notification availability.
 
 ## Recovery contents
 
 - `project/QVRLite/`: full source, assets, build scripts and tests.
 - `signing/`: original PKCS#12, JKS, certificates, alias details and password file. Keep this archive private.
-- `toolchain/sdk/build-tools/37.0.0/`: complete supplied build tools.
-- `toolchain/sdk/platforms/android-37.2/`: complete supplied platform including android.jar.
+- `toolchain/sdk/build-tools/37.0.0/`: complete build tools.
+- `toolchain/sdk/platforms/android-37.2/`: complete platform including android.jar.
 - `toolchain/jdk/` and ECJ compiler: bundled Linux x86_64 build runtime.
 - `tools/rebuild_offline.py`: one-command offline signed rebuild and host tests.
 - `tools/validate_all.py`: offline build, product checks and certificate/alignment verification.
